@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.1.0/opencode-kit_0.1.0_windows_amd64.zip",
+            "bin": [
+                "opencode-kit.exe"
+            ],
+            "hash": "9021f6eaf5b025ecfe970ba3087872a308b01541e3c01b33a8613e53c14b923a"
+        }
+    },
+    "homepage": "https://github.com/cggherasim/opencode-kit",
+    "license": "MIT",
+    "description": "Composable profiles, reusable components, and managed configuration for OpenCode"
+}
