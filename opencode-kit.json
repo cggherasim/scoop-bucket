@@ -1,19 +1,19 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.5.0/opencode-kit_0.5.0_windows_amd64.zip",
+            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.6.0/opencode-kit_0.6.0_windows_amd64.zip",
             "bin": [
                 "opencode-kit.exe"
             ],
-            "hash": "013994ba07e21531834e45cb3437d4de08623bdb06ea62a649798a8546d0cdd1"
+            "hash": "e00497391568b6bda2b6487e33e94868500c51092b43064f2c65015804334c14"
         },
         "arm64": {
-            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.5.0/opencode-kit_0.5.0_windows_arm64.zip",
+            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.6.0/opencode-kit_0.6.0_windows_arm64.zip",
             "bin": [
                 "opencode-kit.exe"
             ],
-            "hash": "5a6b96d55b688e814fb9b4093ae8327e69cb2d82ef584cd95b20110ae938add3"
+            "hash": "8af1e1703dde056b5d72c6c064c0ed6a8fcd130c35127200b7cd83f864dfc4d5"
         }
     },
     "homepage": "https://github.com/cggherasim/opencode-kit",
