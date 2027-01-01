@@ -1,22 +1,22 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.3.0/opencode-kit_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.4.0/opencode-kit_0.4.0_windows_amd64.zip",
             "bin": [
                 "opencode-kit.exe"
             ],
-            "hash": "bb5dccce43fb15c4e76ef8da241ed01b45f651bc9e147c604d3c3aaeb550b9b9"
+            "hash": "76480a0c0d1fc0ca4a3b65c1c54adaa21bcd9c3deb97e55b3e7f4601ed998ba9"
         },
         "arm64": {
-            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.3.0/opencode-kit_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/cggherasim/opencode-kit/releases/download/v0.4.0/opencode-kit_0.4.0_windows_arm64.zip",
             "bin": [
                 "opencode-kit.exe"
             ],
-            "hash": "bd773e4e4086c69c446b3ab0b8c0cfae0dc8ec00b1d3a9feba8b8dee289a6176"
+            "hash": "247eda102d81c4d4189116c5b11e91e5bd10be7a977fa77c7341154b541718cf"
         }
     },
     "homepage": "https://github.com/cggherasim/opencode-kit",
     "license": "MIT",
-    "description": "Composable profiles, reusable components, and managed configuration for OpenCode"
+    "description": "Composable modules, curated presets, and managed configuration for OpenCode"
 }
